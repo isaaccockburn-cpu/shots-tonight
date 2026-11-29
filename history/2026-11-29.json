@@ -1,0 +1,995 @@
+{
+ "date": "Nov 29, 2026",
+ "generated": "2026-11-29T12:21:09+00:00",
+ "games": [
+  {
+   "away": "MIN",
+   "home": "CHI",
+   "team_proj": {
+    "MIN": {
+     "ev": 23.7,
+     "pp": 4.9,
+     "total": 28.6,
+     "pp_min": 6.0,
+     "trend": "down"
+    },
+    "CHI": {
+     "ev": 19.5,
+     "pp": 3.6,
+     "total": 23.0,
+     "pp_min": 5.0,
+     "trend": "flat"
+    }
+   },
+   "players": [
+    {
+     "player": "Matt Boldy",
+     "team": "MIN",
+     "lam": 3.52,
+     "probs": {
+      "1+": 0.97,
+      "2+": 0.866,
+      "3+": 0.683,
+      "4+": 0.468,
+      "5+": 0.278
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Joel Eriksson Ek",
+     "team": "MIN",
+     "lam": 3.31,
+     "probs": {
+      "1+": 0.963,
+      "2+": 0.842,
+      "3+": 0.642,
+      "4+": 0.421,
+      "5+": 0.239
+     },
+     "trend": "up",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Kirill Kaprizov",
+     "team": "MIN",
+     "lam": 2.54,
+     "probs": {
+      "1+": 0.921,
+      "2+": 0.72,
+      "3+": 0.466,
+      "4+": 0.251,
+      "5+": 0.114
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Blake Coleman",
+     "team": "MIN",
+     "lam": 2.38,
+     "probs": {
+      "1+": 0.907,
+      "2+": 0.687,
+      "3+": 0.425,
+      "4+": 0.217,
+      "5+": 0.093
+     },
+     "trend": "up",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Frank Nazar",
+     "team": "CHI",
+     "lam": 1.91,
+     "probs": {
+      "1+": 0.852,
+      "2+": 0.57,
+      "3+": 0.3,
+      "4+": 0.128,
+      "5+": 0.045
+     },
+     "trend": "up",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Roman Kantserov",
+     "team": "CHI",
+     "lam": 1.88,
+     "probs": {
+      "1+": 0.847,
+      "2+": 0.56,
+      "3+": 0.29,
+      "4+": 0.121,
+      "5+": 0.042
+     },
+     "trend": "up",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Brock Faber",
+     "team": "MIN",
+     "lam": 1.8,
+     "probs": {
+      "1+": 0.835,
+      "2+": 0.538,
+      "3+": 0.27,
+      "4+": 0.109,
+      "5+": 0.037
+     },
+     "trend": "flat",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Anton Frondell",
+     "team": "CHI",
+     "lam": 1.72,
+     "probs": {
+      "1+": 0.822,
+      "2+": 0.514,
+      "3+": 0.249,
+      "4+": 0.097,
+      "5+": 0.031
+     },
+     "trend": "down",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Danila Yurov",
+     "team": "MIN",
+     "lam": 1.7,
+     "probs": {
+      "1+": 0.817,
+      "2+": 0.506,
+      "3+": 0.242,
+      "4+": 0.093,
+      "5+": 0.029
+     },
+     "trend": "up",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Sam Rinzel",
+     "team": "CHI",
+     "lam": 1.69,
+     "probs": {
+      "1+": 0.816,
+      "2+": 0.504,
+      "3+": 0.241,
+      "4+": 0.092,
+      "5+": 0.029
+     },
+     "trend": "up",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Maxim Shabanov",
+     "team": "MIN",
+     "lam": 1.47,
+     "probs": {
+      "1+": 0.769,
+      "2+": 0.431,
+      "3+": 0.183,
+      "4+": 0.061,
+      "5+": 0.017
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Michael McCarron",
+     "team": "MIN",
+     "lam": 1.46,
+     "probs": {
+      "1+": 0.768,
+      "2+": 0.43,
+      "3+": 0.182,
+      "4+": 0.061,
+      "5+": 0.017
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Bobby Brink",
+     "team": "MIN",
+     "lam": 1.46,
+     "probs": {
+      "1+": 0.767,
+      "2+": 0.427,
+      "3+": 0.18,
+      "4+": 0.06,
+      "5+": 0.017
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Ryan Hartman",
+     "team": "MIN",
+     "lam": 1.37,
+     "probs": {
+      "1+": 0.745,
+      "2+": 0.397,
+      "3+": 0.159,
+      "4+": 0.05,
+      "5+": 0.013
+     },
+     "trend": "up",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Oliver Moore",
+     "team": "CHI",
+     "lam": 1.31,
+     "probs": {
+      "1+": 0.73,
+      "2+": 0.377,
+      "3+": 0.145,
+      "4+": 0.044,
+      "5+": 0.011
+     },
+     "trend": "down",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Artyom Levshunov",
+     "team": "CHI",
+     "lam": 1.25,
+     "probs": {
+      "1+": 0.714,
+      "2+": 0.356,
+      "3+": 0.132,
+      "4+": 0.038,
+      "5+": 0.009
+     },
+     "trend": "up",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Jared Spurgeon",
+     "team": "MIN",
+     "lam": 1.23,
+     "probs": {
+      "1+": 0.709,
+      "2+": 0.349,
+      "3+": 0.128,
+      "4+": 0.037,
+      "5+": 0.009
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Ryan Donato",
+     "team": "CHI",
+     "lam": 1.17,
+     "probs": {
+      "1+": 0.688,
+      "2+": 0.325,
+      "3+": 0.113,
+      "4+": 0.031,
+      "5+": 0.007
+     },
+     "trend": "flat",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Kevin Korchinski",
+     "team": "CHI",
+     "lam": 1.12,
+     "probs": {
+      "1+": 0.674,
+      "2+": 0.308,
+      "3+": 0.104,
+      "4+": 0.027,
+      "5+": 0.006
+     },
+     "trend": "up",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Jonas Brodin",
+     "team": "MIN",
+     "lam": 1.11,
+     "probs": {
+      "1+": 0.67,
+      "2+": 0.304,
+      "3+": 0.101,
+      "4+": 0.026,
+      "5+": 0.006
+     },
+     "trend": "flat",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Matt Kiersted",
+     "team": "MIN",
+     "lam": 1.02,
+     "probs": {
+      "1+": 0.638,
+      "2+": 0.27,
+      "3+": 0.083,
+      "4+": 0.02,
+      "5+": 0.004
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Andrew Mangiapane",
+     "team": "CHI",
+     "lam": 0.98,
+     "probs": {
+      "1+": 0.626,
+      "2+": 0.258,
+      "3+": 0.077,
+      "4+": 0.018,
+      "5+": 0.003
+     },
+     "trend": "flat",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Cole Smith",
+     "team": "CHI",
+     "lam": 0.94,
+     "probs": {
+      "1+": 0.608,
+      "2+": 0.241,
+      "3+": 0.069,
+      "4+": 0.015,
+      "5+": 0.003
+     },
+     "trend": "down",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Yakov Trenin",
+     "team": "MIN",
+     "lam": 0.93,
+     "probs": {
+      "1+": 0.605,
+      "2+": 0.238,
+      "3+": 0.068,
+      "4+": 0.015,
+      "5+": 0.003
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Alex Vlasic",
+     "team": "CHI",
+     "lam": 0.9,
+     "probs": {
+      "1+": 0.594,
+      "2+": 0.228,
+      "3+": 0.063,
+      "4+": 0.014,
+      "5+": 0.002
+     },
+     "trend": "down",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Ryan Greene",
+     "team": "CHI",
+     "lam": 0.87,
+     "probs": {
+      "1+": 0.581,
+      "2+": 0.216,
+      "3+": 0.058,
+      "4+": 0.012,
+      "5+": 0.002
+     },
+     "trend": "flat",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "Zach Bogosian",
+     "team": "MIN",
+     "lam": 0.85,
+     "probs": {
+      "1+": 0.571,
+      "2+": 0.208,
+      "3+": 0.054,
+      "4+": 0.011,
+      "5+": 0.002
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Marcus Foligno",
+     "team": "MIN",
+     "lam": 0.84,
+     "probs": {
+      "1+": 0.568,
+      "2+": 0.205,
+      "3+": 0.053,
+      "4+": 0.011,
+      "5+": 0.002
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    },
+    {
+     "player": "Teuvo Teravainen",
+     "team": "CHI",
+     "lam": 0.84,
+     "probs": {
+      "1+": 0.57,
+      "2+": 0.207,
+      "3+": 0.054,
+      "4+": 0.011,
+      "5+": 0.002
+     },
+     "trend": "flat",
+     "opp": "MIN",
+     "home": true
+    },
+    {
+     "player": "David Spacek",
+     "team": "MIN",
+     "lam": 0.83,
+     "probs": {
+      "1+": 0.563,
+      "2+": 0.201,
+      "3+": 0.051,
+      "4+": 0.01,
+      "5+": 0.002
+     },
+     "trend": "down",
+     "opp": "CHI",
+     "home": false
+    }
+   ]
+  },
+  {
+   "away": "VAN",
+   "home": "BOS",
+   "team_proj": {
+    "VAN": {
+     "ev": 18.5,
+     "pp": 4.0,
+     "total": 22.5,
+     "pp_min": 5.8,
+     "trend": "flat"
+    },
+    "BOS": {
+     "ev": 25.0,
+     "pp": 4.6,
+     "total": 29.6,
+     "pp_min": 5.2,
+     "trend": "flat"
+    }
+   },
+   "players": [
+    {
+     "player": "David Pastrnak",
+     "team": "BOS",
+     "lam": 3.57,
+     "probs": {
+      "1+": 0.972,
+      "2+": 0.871,
+      "3+": 0.691,
+      "4+": 0.477,
+      "5+": 0.287
+     },
+     "trend": "down",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Elias Lindholm",
+     "team": "BOS",
+     "lam": 2.39,
+     "probs": {
+      "1+": 0.909,
+      "2+": 0.69,
+      "3+": 0.428,
+      "4+": 0.22,
+      "5+": 0.095
+     },
+     "trend": "up",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Jake DeBrusk",
+     "team": "VAN",
+     "lam": 2.31,
+     "probs": {
+      "1+": 0.901,
+      "2+": 0.672,
+      "3+": 0.408,
+      "4+": 0.203,
+      "5+": 0.085
+     },
+     "trend": "down",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "JJ Peterka",
+     "team": "BOS",
+     "lam": 2.17,
+     "probs": {
+      "1+": 0.886,
+      "2+": 0.638,
+      "3+": 0.369,
+      "4+": 0.174,
+      "5+": 0.069
+     },
+     "trend": "down",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Fraser Minten",
+     "team": "BOS",
+     "lam": 2.17,
+     "probs": {
+      "1+": 0.886,
+      "2+": 0.639,
+      "3+": 0.37,
+      "4+": 0.175,
+      "5+": 0.07
+     },
+     "trend": "up",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Morgan Geekie",
+     "team": "BOS",
+     "lam": 2.05,
+     "probs": {
+      "1+": 0.871,
+      "2+": 0.607,
+      "3+": 0.336,
+      "4+": 0.152,
+      "5+": 0.057
+     },
+     "trend": "up",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Pavel Zacha",
+     "team": "BOS",
+     "lam": 1.89,
+     "probs": {
+      "1+": 0.849,
+      "2+": 0.564,
+      "3+": 0.294,
+      "4+": 0.124,
+      "5+": 0.043
+     },
+     "trend": "flat",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Brock Boeser",
+     "team": "VAN",
+     "lam": 1.79,
+     "probs": {
+      "1+": 0.832,
+      "2+": 0.533,
+      "3+": 0.265,
+      "4+": 0.106,
+      "5+": 0.035
+     },
+     "trend": "up",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Linus Karlsson",
+     "team": "VAN",
+     "lam": 1.78,
+     "probs": {
+      "1+": 0.832,
+      "2+": 0.532,
+      "3+": 0.264,
+      "4+": 0.106,
+      "5+": 0.035
+     },
+     "trend": "down",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Marco Rossi",
+     "team": "VAN",
+     "lam": 1.76,
+     "probs": {
+      "1+": 0.829,
+      "2+": 0.526,
+      "3+": 0.26,
+      "4+": 0.103,
+      "5+": 0.034
+     },
+     "trend": "up",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Liam Ohgren",
+     "team": "VAN",
+     "lam": 1.74,
+     "probs": {
+      "1+": 0.824,
+      "2+": 0.518,
+      "3+": 0.253,
+      "4+": 0.099,
+      "5+": 0.032
+     },
+     "trend": "up",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Filip Chytil",
+     "team": "VAN",
+     "lam": 1.66,
+     "probs": {
+      "1+": 0.811,
+      "2+": 0.495,
+      "3+": 0.233,
+      "4+": 0.088,
+      "5+": 0.027
+     },
+     "trend": "down",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Jonathan Lekkerim\u00e4ki",
+     "team": "VAN",
+     "lam": 1.64,
+     "probs": {
+      "1+": 0.806,
+      "2+": 0.488,
+      "3+": 0.227,
+      "4+": 0.084,
+      "5+": 0.026
+     },
+     "trend": "down",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Charlie McAvoy",
+     "team": "BOS",
+     "lam": 1.54,
+     "probs": {
+      "1+": 0.786,
+      "2+": 0.457,
+      "3+": 0.202,
+      "4+": 0.071,
+      "5+": 0.021
+     },
+     "trend": "down",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Matthew Poitras",
+     "team": "BOS",
+     "lam": 1.38,
+     "probs": {
+      "1+": 0.749,
+      "2+": 0.402,
+      "3+": 0.162,
+      "4+": 0.052,
+      "5+": 0.014
+     },
+     "trend": "flat",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Casey Mittelstadt",
+     "team": "BOS",
+     "lam": 1.36,
+     "probs": {
+      "1+": 0.742,
+      "2+": 0.393,
+      "3+": 0.156,
+      "4+": 0.049,
+      "5+": 0.013
+     },
+     "trend": "down",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Hampus Lindholm",
+     "team": "BOS",
+     "lam": 1.35,
+     "probs": {
+      "1+": 0.74,
+      "2+": 0.39,
+      "3+": 0.154,
+      "4+": 0.048,
+      "5+": 0.012
+     },
+     "trend": "flat",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Mason Lohrei",
+     "team": "BOS",
+     "lam": 1.35,
+     "probs": {
+      "1+": 0.741,
+      "2+": 0.391,
+      "3+": 0.155,
+      "4+": 0.048,
+      "5+": 0.012
+     },
+     "trend": "up",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Filip Hronek",
+     "team": "VAN",
+     "lam": 1.31,
+     "probs": {
+      "1+": 0.729,
+      "2+": 0.375,
+      "3+": 0.144,
+      "4+": 0.044,
+      "5+": 0.011
+     },
+     "trend": "up",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Sean Kuraly",
+     "team": "BOS",
+     "lam": 1.29,
+     "probs": {
+      "1+": 0.725,
+      "2+": 0.37,
+      "3+": 0.141,
+      "4+": 0.042,
+      "5+": 0.01
+     },
+     "trend": "down",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Tanner Jeannot",
+     "team": "BOS",
+     "lam": 1.26,
+     "probs": {
+      "1+": 0.716,
+      "2+": 0.359,
+      "3+": 0.134,
+      "4+": 0.039,
+      "5+": 0.009
+     },
+     "trend": "up",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Mark Kastelic",
+     "team": "BOS",
+     "lam": 1.15,
+     "probs": {
+      "1+": 0.682,
+      "2+": 0.318,
+      "3+": 0.109,
+      "4+": 0.029,
+      "5+": 0.006
+     },
+     "trend": "down",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Connor Clifton",
+     "team": "BOS",
+     "lam": 1.14,
+     "probs": {
+      "1+": 0.679,
+      "2+": 0.315,
+      "3+": 0.107,
+      "4+": 0.029,
+      "5+": 0.006
+     },
+     "trend": "up",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Marat Khusnutdinov",
+     "team": "BOS",
+     "lam": 1.09,
+     "probs": {
+      "1+": 0.664,
+      "2+": 0.298,
+      "3+": 0.098,
+      "4+": 0.025,
+      "5+": 0.005
+     },
+     "trend": "down",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Drew O'Connor",
+     "team": "VAN",
+     "lam": 1.08,
+     "probs": {
+      "1+": 0.662,
+      "2+": 0.295,
+      "3+": 0.097,
+      "4+": 0.025,
+      "5+": 0.005
+     },
+     "trend": "down",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Nikita Zadorov",
+     "team": "BOS",
+     "lam": 1.01,
+     "probs": {
+      "1+": 0.635,
+      "2+": 0.267,
+      "3+": 0.082,
+      "4+": 0.02,
+      "5+": 0.004
+     },
+     "trend": "up",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Zeev Buium",
+     "team": "VAN",
+     "lam": 0.96,
+     "probs": {
+      "1+": 0.618,
+      "2+": 0.251,
+      "3+": 0.074,
+      "4+": 0.017,
+      "5+": 0.003
+     },
+     "trend": "up",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Cole Reinhardt",
+     "team": "VAN",
+     "lam": 0.95,
+     "probs": {
+      "1+": 0.615,
+      "2+": 0.247,
+      "3+": 0.072,
+      "4+": 0.016,
+      "5+": 0.003
+     },
+     "trend": "flat",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Will Borgen",
+     "team": "BOS",
+     "lam": 0.95,
+     "probs": {
+      "1+": 0.612,
+      "2+": 0.245,
+      "3+": 0.071,
+      "4+": 0.016,
+      "5+": 0.003
+     },
+     "trend": "down",
+     "opp": "VAN",
+     "home": true
+    },
+    {
+     "player": "Elias Pettersson",
+     "team": "VAN",
+     "lam": 0.94,
+     "probs": {
+      "1+": 0.608,
+      "2+": 0.241,
+      "3+": 0.069,
+      "4+": 0.015,
+      "5+": 0.003
+     },
+     "trend": "up",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Tom Willander",
+     "team": "VAN",
+     "lam": 0.91,
+     "probs": {
+      "1+": 0.597,
+      "2+": 0.23,
+      "3+": 0.064,
+      "4+": 0.014,
+      "5+": 0.002
+     },
+     "trend": "down",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Paul Cotter",
+     "team": "VAN",
+     "lam": 0.83,
+     "probs": {
+      "1+": 0.565,
+      "2+": 0.203,
+      "3+": 0.052,
+      "4+": 0.01,
+      "5+": 0.002
+     },
+     "trend": "up",
+     "opp": "BOS",
+     "home": false
+    },
+    {
+     "player": "Ty Mueller",
+     "team": "VAN",
+     "lam": 0.83,
+     "probs": {
+      "1+": 0.565,
+      "2+": 0.203,
+      "3+": 0.052,
+      "4+": 0.01,
+      "5+": 0.002
+     },
+     "trend": "flat",
+     "opp": "BOS",
+     "home": false
+    }
+   ]
+  }
+ ]
+}
